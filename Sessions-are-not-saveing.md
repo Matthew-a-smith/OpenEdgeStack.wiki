@@ -1,4 +1,3 @@
-## Sessions are not saveing 
 SPIFFS is required during setup before sending the join to save all of the session infomation.
 You can connect multiple end devices (e.g., sensors, nodes, etc.) to a single gateway — usually up to 8 or more depending on memory.
 
