@@ -1,8 +1,5 @@
 Welcome to the OpenEdgeStack wiki!
 
-```markdown
-# EdgeStack API
-
 ## Include Library
 
 ```arduino
