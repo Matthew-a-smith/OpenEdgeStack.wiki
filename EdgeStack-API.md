@@ -42,8 +42,6 @@ float frequency_plan = 915.0; // Frequency (in MHz)
 You must create your own keys. The most important is the hmacKey, which should be kept secret.
 appEUI and appKey are used once during join to derive appsKey and nwkSKey.
 
-Your gateway does not need the gatewayEUI that is only for end devices if you want to send stuff directly to the endDevice from the gateway.
-
 ```cpp
 // Device EUI (64-bit unique device ID)
 uint8_t devEUI[8] = {
