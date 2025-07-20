@@ -5,8 +5,7 @@ Welcome to the OpenEdgeStack wiki!
 ### Include Library
 
 ```cpp
-#include <LoraWANLite.h>
-#include <EndDevice.h>
+#include <OpenEdgeStack.h>
 
 #include <RadioLib.h>
 #include <Wire.h>
